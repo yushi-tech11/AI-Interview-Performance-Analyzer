@@ -4,5 +4,4 @@ numpy
 scikit-learn
 nltk
 SpeechRecognition
-cosine_similarity
-SentenceTransformer
+sentence-transformers
