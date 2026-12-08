@@ -4,6 +4,5 @@ numpy
 scikit-learn
 nltk
 SpeechRecognition
-TfidfVectorizer
 cosine_similarity
 SentenceTransformer
