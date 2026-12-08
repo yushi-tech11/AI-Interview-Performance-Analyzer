@@ -650,6 +650,7 @@ if st.session_state.show_history:
     if st.session_state.answer_history:
 
         history_df = pd.DataFrame(st.session_state.answer_history)
+        st.write("History columns:", history_df.columns.tolist())
 
         st.dataframe(
             history_df,
