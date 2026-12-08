@@ -90,6 +90,7 @@ The goal is to make interview practice feel more interactive and engaging.
 - Python – Core programming language
 - Streamlit – Interactive web application
 - Pandas – Data handling
+- Matplotlib - Performance trend visualization and charts
 - Scikit-learn – TF-IDF and text similarity
 - NLP – Text analysis and answer evaluation
 - HTML & CSS – Custom interface and animations
