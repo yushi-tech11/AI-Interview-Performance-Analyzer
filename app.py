@@ -651,7 +651,6 @@ if st.session_state.show_history:
     if st.session_state.answer_history:
 
         history_df = pd.DataFrame(st.session_state.answer_history)
-        st.write("History columns:", history_df.columns.tolist())
 
         st.dataframe(
             history_df,
@@ -669,20 +668,57 @@ if st.session_state.show_history:
 
         if scores.notna().any():
 
-            fig, ax = plt.subplots(figsize=(8, 4))
+            fig, ax = plt.subplots(figsize=(9, 4))
 
-            attempts = range(1, len(history_df) + 1)
+            attempts = list(range(1, len(scores) + 1))
+
+            ax.set_facecolor("#0B1F3A")
+            fig.patch.set_facecolor("#0B1F3A")
 
             ax.plot(
                 attempts,
                 scores,
-                marker="o"
+                color="#54C8FF",
+                linewidth=3,
+                marker="o",
+                markersize=8,
+                markerfacecolor="#FFFFFF",
+                markeredgecolor="#54C8FF",
+                markeredgewidth=2
             )
 
-            ax.set_xlabel("Attempt")
-            ax.set_ylabel("Overall Score (%)")
-            ax.set_title("Performance Trend")
-            ax.grid(True)
+            ax.fill_between(
+                attempts,
+                scores,
+                color="#54C8FF",
+                alpha=0.15
+            )
+
+            ax.set_title(
+                "Your Performance Journey",
+                color="white",
+                fontsize=16,
+                fontweight="bold",
+                pad=20
+            )
+
+            ax.set_xlabel("Attempt", color="white")
+            ax.set_ylabel("Overall Score (%)", color="white")
+
+            ax.tick_params(colors="white")
+
+            ax.set_ylim(0, 100)
+
+            ax.grid(
+                True,
+                linestyle="--",
+                alpha=0.15
+            )
+
+            for spine in ax.spines.values():
+                spine.set_visible(False)
+
+            fig.tight_layout()
 
             st.pyplot(fig)
             plt.close(fig)
