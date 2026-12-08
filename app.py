@@ -709,7 +709,10 @@ if st.session_state.show_history:
 
             ax.tick_params(colors="white")
 
-            ax.set_ylim(0, 100)
+            ax.set_ylim(
+                min(-10, scores.min() - 5),
+                max(100, scores.max() + 5)
+            )
 
             ax.grid(
                 True,
