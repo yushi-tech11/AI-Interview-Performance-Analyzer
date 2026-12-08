@@ -1,0 +1,10 @@
+streamlit==1.50.0
+pandas
+numpy
+scikit-learn
+nltk
+SpeechRecognition
+io
+TfidfVectorizer
+cosine_similarity
+SentenceTransformer
