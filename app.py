@@ -660,22 +660,43 @@ if st.session_state.show_history:
         )
 
         # Performance Trend
-        history_df["Attempt"] = range(1, len(history_df) + 1)
-
         st.subheader("📈 Performance Trend")
 
-        if not history_df.empty:
-            chart_data = history_df.set_index("Attempt")[["Overall Score"]]
+        scores = pd.to_numeric(
+            history_df["Overall Score"].astype(str).str.replace("%", "", regex=False),
+            errors="coerce"
+        )
 
-            st.line_chart(chart_data)
+        if scores.notna().any():
+
+            fig, ax = plt.subplots(figsize=(8, 4))
+
+            attempts = range(1, len(history_df) + 1)
+
+            ax.plot(
+                attempts,
+                scores,
+                marker="o"
+            )
+
+            ax.set_xlabel("Attempt")
+            ax.set_ylabel("Overall Score (%)")
+            ax.set_title("Performance Trend")
+            ax.grid(True)
+
+            st.pyplot(fig)
+            plt.close(fig)
 
         else:
             st.info("No performance data available yet.")
+
+        # Performance Summary
         st.subheader("🏆 Performance Summary")
 
         total_attempts = len(history_df)
-        average_score = history_df["Overall Score"].mean()
-        highest_score = history_df["Overall Score"].max()
+
+        average_score = scores.mean()
+        highest_score = scores.max()
 
         col1, col2, col3 = st.columns(3)
 
@@ -690,18 +711,16 @@ if st.session_state.show_history:
             st.markdown("### Average Score")
             st.metric(
                 label=" ",
-                value=f"{average_score:.2f}%"
+                value=f"{average_score:.2f}%" if pd.notna(average_score) else "N/A"
             )
 
         with col3:
             st.markdown("### Highest Score")
             st.metric(
                 label=" ",
-                value=f"{highest_score:.2f}%"
+                value=f"{highest_score:.2f}%" if pd.notna(highest_score) else "N/A"
             )
-    else:
-        st.info("Your answer history will appear here after your first attempt.")
-        
+               
 
 # Round Rankings
 with ranking_tab:
