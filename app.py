@@ -3,6 +3,7 @@ import pandas as pd
 import speech_recognition as sr
 import io
 from src.analyzer import analyze_answer,analyze_full_answer
+import matplotlib.pyplot as plt
 
 if "answer_text" not in st.session_state:
     st.session_state.answer_text = ""
