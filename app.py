@@ -662,10 +662,10 @@ if st.session_state.show_history:
         history_df["Attempt"] = range(1, len(history_df) + 1)
 
         if not history_df.empty:
-    chart_data = history_df.set_index("Attempt")[["Overall Score"]]
-    st.line_chart(chart_data)
-else:
-    st.info("No performance data available yet.")
+        chart_data = history_df.set_index("Attempt")[["Overall Score"]]
+        st.line_chart(chart_data)
+        else:
+        st.info("No performance data available yet.")
 
         st.subheader("🏆 Performance Summary")
 
