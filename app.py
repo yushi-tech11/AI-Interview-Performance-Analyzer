@@ -672,9 +672,11 @@ if st.session_state.show_history:
 
             attempts = list(range(1, len(scores) + 1))
 
-            ax.set_facecolor("#0B1F3A")
-            fig.patch.set_facecolor("#0B1F3A")
+            ax.set_facecolor((0.04, 0.12, 0.23, 0.45))
+            fig.patch.set_facecolor((0.04, 0.12, 0.23, 0.0))
 
+            ax.patch.set_alpha(0.45)
+            fig.patch.set_alpha(0.0)
             ax.plot(
                 attempts,
                 scores,
