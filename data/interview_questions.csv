@@ -1,0 +1,11 @@
+question,expected_keywords,expected_answer
+What is Python?,"programming language, interpreted, dynamic typing","Python is a high-level, interpreted programming language with dynamic typing."
+What is a primary key?,"unique, identify, record, table","A primary key uniquely identifies each record in a database table"
+What is overfitting?,"training data, generalization, model","Overfitting occurs when a model learns training data too closely and performs poorly on unseen data."
+What is supervised learning?,"labeled data, input, output, learning","Supervised learning trains a model using labelled data containing input and expected output."
+What is a confusion matrix?,"true positive, true negative, false positive, false negative","A confusion matrix evaluates a classification model using true positives, true negatives, false positives and false negatives."
+What is normalization in DBMS?,"database, redundancy, tables, dependencies","Normalization organizes database tables to reduce redundancy and improve data consistency."
+What is an API?,"interface, communication, software, requests","An API allows different software applications to communicate and exchange data."
+What is time complexity?,"algorithm, input size, growth, efficiency","Time complexity describes how an algorithm's execution time grows with input size."
+What is missing data?,"null, incomplete, imputation, deletion","Missing data refers to absent values in a dataset and can be handled using deletion or imputation."
+What is data visualization?,"charts, graphs, patterns, data","Data visualization represents information through charts and graphs to identify patterns and trends."
