@@ -48,6 +48,14 @@ st.set_page_config(
     page_icon="🎯",
     layout="wide")
 st.markdown("""
+header[data-testid="stHeader"] {
+    background-color: #071B3A !important;
+}
+
+[data-testid="stToolbar"] {
+    background-color: #071B3A !important;
+}
+
 <style>
 .stApp {
     background: linear-gradient(135deg, #06152E, #0B2850, #123F70);
