@@ -234,11 +234,6 @@ header[data-testid="stHeader"] {
 [data-testid="stToolbar"] {
     background-color: #176B91 !important;
 }
-background: linear-gradient(
-    135deg,
-    #176B91,
-    #263746
-);
 </style>
 """, unsafe_allow_html=True)
 st.markdown("""
