@@ -228,11 +228,11 @@ h1, h2, h3, p, label {
     transform: scale(1.03);
 }
 header[data-testid="stHeader"] {
-    background-color: #071B3A !important;
+    background-color: #263746 !important;
 }
 
 [data-testid="stToolbar"] {
-    background-color: #071B3A !important;
+    background-color: #263746 !important;
 }
 </style>
 """, unsafe_allow_html=True)
