@@ -48,14 +48,6 @@ st.set_page_config(
     page_icon="🎯",
     layout="wide")
 st.markdown("""
-header[data-testid="stHeader"] {
-    background-color: #071B3A !important;
-}
-
-[data-testid="stToolbar"] {
-    background-color: #071B3A !important;
-}
-
 <style>
 .stApp {
     background: linear-gradient(135deg, #06152E, #0B2850, #123F70);
@@ -234,6 +226,13 @@ h1, h2, h3, p, label {
 .stButton > button:hover {
     box-shadow: 0 0 15px #35B8E8;
     transform: scale(1.03);
+}
+header[data-testid="stHeader"] {
+    background-color: #071B3A !important;
+}
+
+[data-testid="stToolbar"] {
+    background-color: #071B3A !important;
 }
 </style>
 """, unsafe_allow_html=True)
