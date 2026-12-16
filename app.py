@@ -261,7 +261,7 @@ with st.sidebar:
     } 
     </style>""", unsafe_allow_html=True)
     
-    st.title("🎯 Interview Analyzer")
+    st.title(" Interview Analyzer")
 
     st.write("Welcome to your interview practice space!")
 
